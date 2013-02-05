@@ -1,6 +1,6 @@
 tux3
 ========
-Latest tux3 source can get from git://github.com/OGAWAHirofumi/tux3.git.
+Latest tux3 source can get from <git://github.com/OGAWAHirofumi/tux3.git>
 
 So, you can get the source from,
 
