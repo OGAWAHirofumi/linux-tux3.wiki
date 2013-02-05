@@ -4,7 +4,7 @@ Get distribution installer
 --------------------------
 You can download debian(testing) from
 
-[http://www.debian.org/devel/debian-installer/](http://www.debian.org/devel/debian-installer/)
+<http://www.debian.org/devel/debian-installer/>
 
 Create the disk image
 ---------------------
@@ -47,10 +47,10 @@ KVM Tips
 ========
 Some useful kvm options,
 
-- -snapshot      
+- -snapshot
    use temporary file, instead of modifying the original disk image
-- -serial dev   
-   create serial device (file:<filename> is to write output to file)
+- -serial `dev`
+   create serial device (`file:filename` is to write output to file)
 
 With -serial and serial console, you can log the kernel output to host
 side file.
