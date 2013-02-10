@@ -7,8 +7,10 @@ New news for the new year: <http://lwn.net/Articles/531126/>
 
 Development
 -----------
-[Compile](https://github.com/OGAWAHirofumi/tux3/wiki/Compile)
+* [Compile](https://github.com/OGAWAHirofumi/tux3/wiki/Compile)
+* [Buildbot config](https://github.com/OGAWAHirofumi/tux3-buildbot)
+* [Test tools](https://github.com/OGAWAHirofumi/tux3-tests)
 
 Tips
 ----
-[KVM setup](https://github.com/OGAWAHirofumi/tux3/wiki/KVM-setup)
+* [KVM setup](https://github.com/OGAWAHirofumi/tux3/wiki/KVM-setup)
