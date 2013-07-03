@@ -1,5 +1,15 @@
 =Tux3 volume=
 
+==log chain==
+
+==itree==
+
+===inode===
+
+====dtree====
+
+==otable==
+
 =log=
 
 =inode blah=
