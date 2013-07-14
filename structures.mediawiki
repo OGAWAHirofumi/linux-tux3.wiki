@@ -1,23 +1,23 @@
 =Tux3 volume=
 
-==log chain==
+Log chain, itree, otree
 
-==itree==
+=log chain=
 
-btree
+Chain of log blocks
 
-===inode===
+=itree=
 
-inode
+b+tree of inodes indexed by inum
 
-====dtree====
+=inode=
 
-btree
+inode information, dtree
 
-=====data extents=====
+=dtree=
 
-blobs
+b+tree of data extents indexed by logical offset
 
-==otable==
+=otable=
 
-btree
+b+tree of orphan inodes, indexed by inum
