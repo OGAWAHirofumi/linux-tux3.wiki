@@ -3,18 +3,21 @@
 <ul>
   <li>Volume</li>
   <ul>
-    <li>Log chain</li>
-    <li>itree</li>
+    <li>Log chain (linked list)</li>
+    <li>itree (b+tree indexed by inum)</li>
     <ul>
       <li>inode</li>
       <ul>
-        <li>dtree</li>
+        <li>dtree (b+tree indexed by logical offset) </li>
         <ul>
           <li>extent</li>
         </ul>
       </ul>
     </ul>
-    <li>otree</li>
+    <li>otree (b+tree indexed by inum) </li>
+      <ul>
+        <li>inum</li>
+      </ul>
   </ul>
 </ul>
 
