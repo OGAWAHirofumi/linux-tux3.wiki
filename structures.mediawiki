@@ -5,25 +5,42 @@
   <ul>
     <li>Physical structures</li>
     <ul>
+      <li>Superblock</li>
+      <ul>
+        <li>Pointer to root of itree</li>
+        <li>Pointer to root of otree</li>
+        <li>Pointer to head of log chain</li>
+      </ul>
       <li>Log chain (linked list)</li>
       <li>itree (b+tree)</li>
       <ul>
         <li>inode (indexed by inum)</li>
         <ul>
-          <li>attribute list (structure unknown)</li>
+          <li>attribute list (serial encoding of some sort)</li>
           <ul>
             <li>inode attributes</li>
-            <li>dtree attribute (pointer)</li>
             <ul>
-              <li>dtree (b+tree)</li>
+              <li>fixed length attributes</li>
               <ul>
-                <li>extent (indexed by offset)</li>
+                <li>ctime</li>
+                <li>mtime</li>
+                <li>atime</li>
+                <li>link count</li>
+                <li>pointer to root of dtree</li>
+              </ul>
+              <li>variable length attributes</li>
+              <ul>
+                <li>xattrs (structure unknown)</li>
               </ul>
             </ul>
           </ul>
         </ul>
       </ul>
-      <li>otree (b+tree) </li>
+      <li>dtree (b+tree)</li>
+      <ul>
+         <li>extent (indexed by offset)</li>
+      </ul>
+      <li>otree (b+tree)</li>
       <ul>
         <li>inum</li>
       </ul>
@@ -69,18 +86,3 @@ sparse file containing bitmap of inum allocation
 ==block bitmap==
 
 sparse file containing bitmap of block allocation
-
-=Undocumented structures=
-
-Inode, inode attributes
-
-<ul>
-  <li>inode</li>
-  <ul>
-    <li>Attr</li>
-  </ul>
-</ul>
-
-<ul>
-  <li>inode attribute</li>
-</ul>
