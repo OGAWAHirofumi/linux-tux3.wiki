@@ -62,3 +62,19 @@ sparse file containing bitmap of inum allocation
 ==block bitmap==
 
 sparse file containing bitmap of block allocation
+
+=Undocumented structures=
+
+Inode, inode attributes
+
+<ul>
+  <li>inode</li>
+  <ul>
+    <li>Attr</li>
+  </ul>
+</ul>
+
+<ul>
+  <li>inode attribute</li>
+</ul>
+
