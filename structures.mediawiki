@@ -1,26 +1,33 @@
-=Overall structure=
+=Structural Hierarchy=
 
 <ul>
   <li>Volume</li>
   <ul>
-    <li>Log chain (linked list)</li>
-    <li>itree (b+tree indexed by inum)</li>
+    <li>Physical structures</li>
     <ul>
-      <li>inode</li>
+      <li>Log chain (linked list)</li>
+      <li>itree (b+tree)</li>
       <ul>
-        <li>dtree (b+tree indexed by logical offset) </li>
+        <li>inode (indexed by inum)</li>
         <ul>
-          <li>extent</li>
+          <li>dtree (b+tree) </li>
+          <ul>
+            <li>extent (indexed by offset)</li>
+          </ul>
         </ul>
       </ul>
-    </ul>
-    <li>otree (b+tree indexed by inum) </li>
+      <li>otree (b+tree) </li>
       <ul>
         <li>inum</li>
       </ul>
+    </ul>
+    <li>Virtual files</li>
+    <ul>
+      <li>inum allocation bitmap (sparse file)</li>
+      <li>block allocation bitmap (sparse file)</li>
+    </ul>
   </ul>
 </ul>
-
 
 =Component breakdown=
 
@@ -47,3 +54,7 @@ b+tree of data extents indexed by logical offset
 ==otree==
 
 b+tree of orphan inodes, indexed by inum
+
+==inum bitmap==
+
+==block bitmap==
