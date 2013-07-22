@@ -21,7 +21,7 @@
         <li>inum</li>
       </ul>
     </ul>
-    <li>Virtual files</li>
+    <li>Virtual structures</li>
     <ul>
       <li>inum allocation bitmap (sparse file)</li>
       <li>block allocation bitmap (sparse file)</li>
@@ -57,4 +57,8 @@ b+tree of orphan inodes, indexed by inum
 
 ==inum bitmap==
 
+sparse file containing bitmap of inum allocation
+
 ==block bitmap==
+
+sparse file containing bitmap of block allocation
