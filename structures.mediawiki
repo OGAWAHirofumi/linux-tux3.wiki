@@ -10,9 +10,16 @@
       <ul>
         <li>inode (indexed by inum)</li>
         <ul>
-          <li>dtree (b+tree) </li>
+          <li>attribute list (structure unknown)</li>
           <ul>
-            <li>extent (indexed by offset)</li>
+            <li>inode attributes</li>
+            <li>dtree attribute (pointer)</li>
+            <ul>
+              <li>dtree (b+tree)</li>
+              <ul>
+                <li>extent (indexed by offset)</li>
+              </ul>
+            </ul>
           </ul>
         </ul>
       </ul>
@@ -77,4 +84,3 @@ Inode, inode attributes
 <ul>
   <li>inode attribute</li>
 </ul>
-
