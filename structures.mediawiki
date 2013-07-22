@@ -1,23 +1,46 @@
-=Tux3 volume=
+=Overall structure=
+
+<ul>
+  <li>Volume</li>
+  <ul>
+    <li>Log chain</li>
+    <li>itree</li>
+    <ul>
+      <li>inode</li>
+      <ul>
+        <li>dtree</li>
+        <ul>
+          <li>extent</li>
+        </ul>
+      </ul>
+    </ul>
+    <li>otree</li>
+  </ul>
+</ul>
+
+
+=Component breakdown=
+
+==volume==
 
 Log chain, itree, otree
 
-=log chain=
+==log chain==
 
 Chain of log blocks
 
-=itree=
+==itree==
 
 b+tree of inodes indexed by inum
 
-=inode=
+==inode==
 
 inode information, dtree
 
-=dtree=
+==dtree==
 
 b+tree of data extents indexed by logical offset
 
-=otable=
+==otree==
 
 b+tree of orphan inodes, indexed by inum
