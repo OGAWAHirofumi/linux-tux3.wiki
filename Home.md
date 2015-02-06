@@ -14,4 +14,4 @@ Development
 
 Tips
 ----
-* [KVM setup](https://github.com/OGAWAHirofumi/tux3/wiki/KVM-setup)
+* [KVM setup](https://github.com/OGAWAHirofumi/linux-tux3/wiki/KVM-setup)
