@@ -28,14 +28,14 @@ This creates tux3 disk image with raw format. The raw format is simply
 regular file, so it would be easy to use/debug from host side.
 
     $ qemu-img create -f raw tux3.img 8G
-    $ ../tux3/usr/tux3 mkfs -b 512 tux3.img
+    $ tux3 mkfs -b 512 tux3.img
 
 Boot tux3 kernel
 ----------------
 kvm can boot "bzImage" directly by "-kernel", and can pass boot
 parameter by "-append". 
 
-    $ kvm -kernel linux-3.6/arch/x86/boot/bzImage -append "root=/dev/sda1 ro" -hda hdd.img -hdb tux3.img
+    $ kvm -kernel linux-tux3/arch/x86/boot/bzImage -append "root=/dev/sda1 ro" -hda hdd.img -hdb tux3.img
 
 Now you should be able to mount tux3 on kvm.
 
