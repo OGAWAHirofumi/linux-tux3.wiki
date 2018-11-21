@@ -30,9 +30,9 @@ For coverage by "lcov", you can use the following
 
 
 Kernel build
-------------
+============
 Compile kernel for tux3
-========================
+-----------------------
 You can compile kernel as usual, like following
 
 	$ cd linux-tux3
@@ -51,7 +51,7 @@ Or compile and output to separated directory
 	$ make
 
 Compile tux3 as kernel module
-=============================
+-----------------------------
 To compile tux3 as kernel module, you need kernel tree parepared for
 module ("make modules_prepare" or compile kernel)
 
