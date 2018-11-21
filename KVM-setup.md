@@ -10,7 +10,7 @@ Create the disk image
 kvm has the command to create the disk image. This example creates 8GB
 disk image with qcow2 format. (qcow2 is supporting snapshot and copy-on-write)
 
-    $ qemu-img create -f qcow2 hdd.img 8G
+	$ qemu-img create -f qcow2 hdd.img 8G
 
 Install distribution
 ====================
@@ -20,27 +20,27 @@ and redirect to socket in userland.  So, you can just use dhcp on
 installation process, and you don't need additional network
 configuration on host side.
 
-    $ kvm -boot once=d -cdrom debian-wheezy-DI-a1-amd64-netinst.iso -hda hdd.img
+	$ kvm -boot once=d -cdrom debian-wheezy-DI-a1-amd64-netinst.iso -hda hdd.img
 
 Create the disk image for tux3
 ==============================
 This creates tux3 disk image with raw format. The raw format is simply
 regular file, so it would be easy to use/debug from host side.
 
-    $ qemu-img create -f raw tux3.img 8G
-    $ tux3 mkfs -b 512 tux3.img
+	$ qemu-img create -f raw tux3.img 8G
+	$ tux3 mkfs -b 512 tux3.img
 
 Boot tux3 kernel
 ----------------
 kvm can boot "bzImage" directly by "-kernel", and can pass boot
-parameter by "-append". 
+parameter by "-append".
 
-    $ kvm -kernel linux-tux3/arch/x86/boot/bzImage -append "root=/dev/sda1 ro" -hda hdd.img -hdb tux3.img
+	$ kvm -kernel linux-tux3/arch/x86/boot/bzImage -append "root=/dev/sda1 ro" -hda hdd.img -hdb tux3.img
 
 Now you should be able to mount tux3 on kvm.
 
-    $ tux3 mkfs /dev/sdb
-    $ mount -t tux3 /dev/sdb /mnt
+	$ tux3 mkfs /dev/sdb
+	$ mount -t tux3 /dev/sdb /mnt
 
 KVM Tips
 --------
