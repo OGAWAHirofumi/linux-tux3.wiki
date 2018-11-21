@@ -2,7 +2,7 @@ Get distribution installer
 ==========================
 You can download debian(testing) from
 
-<http://www.debian.org/devel/debian-installer/>
+<https://www.debian.org/devel/debian-installer/>
 
 Create the disk image
 =====================
