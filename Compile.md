@@ -1,4 +1,3 @@
-======
 Source
 ------
 Latest tux3 source can get from <git://github.com/OGAWAHirofumi/linux-tux3.git>

@@ -1,4 +1,3 @@
-==========================
 Get distribution installer
 ==========================
 You can download debian(testing) from
